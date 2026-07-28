@@ -17,7 +17,7 @@ export default function App() {
 
   return (
     <div className={`min-h-screen bg-[#fdfcf0] text-[#1f2937] font-sans ${i18n.language === 'ur' ? 'font-ur' : ''}`} dir={i18n.language === 'ur' ? 'rtl' : 'ltr'}>
-      <BrowserRouter>
+      <BrowserRouter basename="/Thir-rezvi/">
         <Navbar />
         <main>
           <Routes>
